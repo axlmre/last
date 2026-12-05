@@ -8,6 +8,6 @@ startCommand: npm start
 healthCheckPath: /health
 envVars:
 - key: NODE_VERSION
-value: "20"
+  value: "20"
 - key: APP_BASE_URL
 sync: fals
